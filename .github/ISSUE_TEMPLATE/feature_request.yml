@@ -1,0 +1,25 @@
+name: Feature request (maintainer)
+description: Track a planned feature. Community members should post in Discussions → Ideas.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Community members:** please post feature ideas in [Discussions → Ideas](../../discussions/new?category=ideas) so others can upvote. This template is for maintainer tracking of planned work.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Why does this matter to operators?
+  - type: input
+    id: discussion
+    attributes:
+      label: Originating Discussion
+      placeholder: "https://github.com/QRV-App/qrv-feedback/discussions/..."

@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature idea
+    url: https://github.com/QRV-App/qrv-feedback/discussions/new?category=ideas
+    about: Suggest and upvote features in Discussions — this is how feature requests should start.
+  - name: Bug report
+    url: https://github.com/QRV-App/qrv-feedback/discussions/new?category=bug-reports
+    about: Report a bug in Discussions. Reproducible ones get triaged into Issues.
+  - name: Usage question
+    url: https://github.com/QRV-App/qrv-feedback/discussions/new?category=q-a
+    about: Ask how to use QRV.
+  - name: Not on GitHub?
+    url: mailto:support@getqrv.com
+    about: Email support@getqrv.com — voting only works on GitHub, but emailed feedback gets read.

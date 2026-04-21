@@ -1,0 +1,63 @@
+name: Bug report (maintainer)
+description: Track a reproducible bug. Community members should post in Discussions → Bug Reports.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Community members:** please report bugs in [Discussions → Bug Reports](../../discussions/new?category=bug-reports). Reproducible ones get triaged into Issues from there. This template is for maintainer tracking.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What's broken and what should happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: QRV version
+      placeholder: "e.g. 2.4.1 (103)"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iPhone
+        - iPad
+        - Mac
+        - Apple Watch
+        - Widget (iOS home screen)
+        - Watch complication
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      placeholder: "e.g. iOS 18.3 / macOS 15.3 / watchOS 11.2"
+    validations:
+      required: true
+  - type: input
+    id: discussion
+    attributes:
+      label: Originating Discussion
+      description: Link to the Discussion this was triaged from, if any.
+      placeholder: "https://github.com/QRV-App/qrv-feedback/discussions/..."
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context

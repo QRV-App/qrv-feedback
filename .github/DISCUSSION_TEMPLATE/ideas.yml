@@ -1,0 +1,37 @@
+title: "[Idea]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before posting, please search existing ideas and upvote any that match with the thumbs-up reaction — it's more effective than a duplicate.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the situation where you wished QRV did something it doesn't.
+      placeholder: "When I'm chasing POTA activators on 40m SSB, I find myself..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How might QRV address this? Rough UI ideas, data sources, or just a sentence — whatever helps.
+    validations:
+      required: true
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Which platforms?
+      options:
+        - label: iPhone / iPad
+        - label: Mac
+        - label: Apple Watch
+        - label: Widgets
+        - label: All / not platform-specific
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Screenshots, links, examples from other apps, or anything else useful.
